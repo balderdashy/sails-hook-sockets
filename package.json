@@ -15,7 +15,7 @@
     "machinepack-redis": "^2.0.3",
     "machinepack-urls": "^6.0.2-0",
     "proxy-addr": "1.1.5",
-    "semver": "7.5.2",
+    "semver": "7.8.6",
     "socket.io": "4.8.1",
     "uid2": "0.0.3"
   },
