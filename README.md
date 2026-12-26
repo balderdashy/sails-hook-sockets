@@ -39,6 +39,18 @@ Click [here](./package.json) to check out the semver range for this hook's Socke
 > For reproducibility, we always pin 3rd party dependencies to a specific version, using a consistent verified version string when possible (see [kit](http://github.com/mikermcneil/kit)).
 
 
+#### Can I use the official Socket.io adapter for Redis?
+
+Yes.  Besides `@sailshq/socket.io-redis`, you can use [`@socket.io/redis-adapter`](https://www.npmjs.com/package/@socket.io/redis-adapter), which also supports newer Socket.io features across servers, such as `emitWithAck()`.  Install it in your app (`npm install @socket.io/redis-adapter`), then in `config/sockets.js`:
+
+```js
+adapter: '@socket.io/redis-adapter',
+url: 'redis://:mypass@myredishost.com:6379',
+```
+
+The other Redis settings work the same way with both adapters.  By default, this hook creates the Redis clients for you.  If you provide your own, set all of `pubClient`, `subClient`, `adminPubClient` and `adminSubClient`.  They can come from `ioredis` or from any version of `redis`, but must already be connected.
+
+
 #### Bugs &nbsp; [![NPM version](https://badge.fury.io/js/sails-hook-sockets.svg)](http://npmjs.com/package/sails-hook-sockets)
 
 To report a bug, [click here](http://sailsjs.com/bugs).

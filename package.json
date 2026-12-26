@@ -20,6 +20,8 @@
     "uid2": "0.0.3"
   },
   "devDependencies": {
+    "@redis/client": "1.6.1",
+    "@socket.io/redis-adapter": "8.3.0",
     "ioredis": "2.4.0",
     "machinepack-fs": "^3.0.0",
     "machinepack-http": "^8.0.0",
